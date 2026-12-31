@@ -1,3 +1,3 @@
 # tarutyyy
 
-![GitHub activity over the last 28 days](./assets/calendar.svg)
+![GitHub activity over the last 12 weeks](./assets/calendar.svg)
